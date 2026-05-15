@@ -1,0 +1,32 @@
+{
+  "name": "graph-jsdoc-extractor",
+  "version": "0.1.0",
+  "description": "Sample library: extract @graph-* JSDoc annotations from a TypeScript codebase and emit graph-loadable NDJSON.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "example": "tsx examples/sample/run.ts"
+  },
+  "keywords": [
+    "graph",
+    "knowledge-graph",
+    "jsdoc",
+    "ts-morph",
+    "agentic-rag",
+    "ai"
+  ],
+  "author": "Ryan Tsuji <@ryantsuji>",
+  "license": "MIT",
+  "dependencies": {
+    "glob": "^11.0.0",
+    "ts-morph": "^25.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
