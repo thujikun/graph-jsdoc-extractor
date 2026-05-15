@@ -69,6 +69,14 @@ pnpm install   # or: npm install
 pnpm run example
 ```
 
+A pre-built copy of the example output lives at
+[`examples/sample/output.ndjson`](examples/sample/output.ndjson) so you can
+see the shape without cloning the repo. Regenerate it with:
+
+```bash
+pnpm run example > examples/sample/output.ndjson
+```
+
 You should see records like:
 
 ```json
